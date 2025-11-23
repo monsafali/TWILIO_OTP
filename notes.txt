@@ -1,0 +1,34 @@
+for vendor for post request
+http://localhost:5000/api/auth/login
+http://localhost:5000/api/auth/logout
+http://localhost:5000/api/auth/reset/:username
+http://localhost:5000/api/auth/updatePassword
+
+
+
+
+
+
+
+for admin for create a adc admin
+http://localhost:5000/api/admin/createADCAdmin
+
+update a adc admin
+http://localhost:5000/api/admin/updateADCAdmin/:id
+
+
+
+
+for adc admin for create a vendor
+post request0
+http://localhost:5000/api/adc/createvendor
+for get all vendor
+http://localhost:5000/api/adc/getallvendor
+for lock vendor id
+http://localhost:5000/api/adc/deactivateVendor/69228bd34202904da1a28b3c
+for unlock vendor
+http://localhost:5000/api/adc/activateVendor/69228bd34202904da1a28b3c
+
+
+for delete vendor
+http://localhost:5000/api/adc/deleteVendor/6921b6b57c81f0a91503ae45
